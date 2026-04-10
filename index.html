@@ -1,11 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microbit Projects</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 30px;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 20px;
+      color: #222;
+    }
+
+    .card p {
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: white;
+      background-color: #0078d4;
+      padding: 8px 14px;
+      border-radius: 8px;
+    }
+
+    .card a:hover {
+      background-color: #005ea6;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
-    asjkfdljsdaklfjasdkjfkladsfkjdasklfjkqjgioqrj
+  <h1>Microbit Project List</h1>
+
+  <div class="container">
+    <div class="card">
+      <h2>1. Compass</h2>
+      <p><strong>Description:</strong> Make compass using microbit</p>
+      <a href="https://makecode.microbit.org/S87195-42349-63160-78963" target="_blank">Open Project</a>
+    </div>
+
+    <div class="card">
+      <h2>2. Temperature</h2>
+      <p><strong>Description:</strong> Program that describes the temperature by using sensor</p>
+      <a href="#">https://makecode.microbit.org/S12342-76443-34493-98907</a>
+    </div>
+
+    <div class="card">
+      <h2>3. Calculator</h2>
+      <p><strong>Description:</strong> Calculates +, -, *, /</p>
+      <a href="#">https://makecode.microbit.org/S09996-19551-03173-30631</a>
+    </div>
+
+    <div class="card">
+      <h2>4. Concentration tester</h2>
+      <p><strong>Description:</strong> Measures volume, and movement detected</p>
+      <a href="#">https://makecode.microbit.org/S86335-03178-25128-73929</a>
+    </div>
+
+    <div class="card">
+      <h2>5. Sound measurement</h2>
+      <p><strong>Description:</strong> Measures decibel</p>
+      <a href="#">https://makecode.microbit.org/S19510-99312-84859-15843</a>
+    </div>
+
+    <div class="card">
+      <h2>6. Morning/Night</h2>
+      <p><strong>Description:</strong> Measures brightness, and then shows the time that it thinks according to the brightness</p>
+      <a href="#">https://makecode.microbit.org/S54318-20375-17068-87169</a>
+    </div>
+
+    <div class="card">
+      <h2>7. Stop watch</h2>
+      <p><strong>Description:</strong> Measures time</p>
+      <a href="#">https://makecode.microbit.org/S60568-60230-33716-88299</a>
+    </div>
+
+    <div class="card">
+      <h2>8. Test</h2>
+      <p><strong>Description:</strong> Moves like a square</p>
+      <a href="#">https://makecode.microbit.org/S57977-74299-57319-03639</a>
+    </div>
+
+    <div class="card">
+      <h2>9. music</h2>
+      <p><strong>Description:</strong> Airplane song</p>
+      <a href="#">https://makecode.microbit.org/S79023-85637-16524-63603</a>
+    </div>
+  </div>
 </body>
 </html>
